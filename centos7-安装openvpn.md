@@ -68,11 +68,11 @@ cd openvpn-admin
 # 配置数据库
 cat <<EOF > /var/www/openvpn-admin/include/config.php
 <?php
-        \$host = 'url';
+        \$host = 'localhost';
         \$port = '3306';
-        \$db   = 'demo';
-        \$user = 'cy';
-        \$pass = 'pass';
+        \$db   = 'openvpn-admin';
+        \$user = '';
+        \$pass = '';
 ?>
 EOF
 
